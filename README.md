@@ -1,5 +1,7 @@
 # SockHound — Linux Socket Inspector
 
+![sockhound.png](img/sockhound.png)
+
 SockHound is a read-only Linux socket inspector with a full-screen terminal UI and a scriptable one-shot CLI. It reads the kernel's procfs socket tables, associates socket inodes with processes where permissions allow, and produces evidence-backed findings that are informational by default.
 
 SockHound answers local questions such as:
